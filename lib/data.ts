@@ -180,35 +180,67 @@ export const moncode = {
   ],
 };
 
-export const projects = [
+export type Project = {
+  title: string;
+  desc: string;
+  tags: string[];
+  moncode?: boolean;
+  image?: string; // e.g. "/projects/akar-studio.png" (file in /public/projects)
+  url?: string; // live site
+  repo?: string; // GitHub link
+};
+
+export const projects: Project[] = [
   {
     title: "AKAR Studio Website",
-    desc: "Company website for AKAR Studio (PT Idea Karya Kreasi), built as a modern, animated frontend.",
+    desc: "Company profile and project portfolio site for Akar Studio — a design and build company by PT Idea Karya Kreasi specializing in architecture, interior design, and civil construction since 2017.",
     tags: ["Next.js", "Tailwind CSS", "TypeScript"],
     moncode: true,
+    image: "/projects/akar.png",
+    url: "https://akarstudioikk.id",
   },
   {
-    title: "Faunafella Care",
-    desc: "One-page landing site for the Russell de Cerra pet grooming brand.",
-    tags: ["Next.js", "Tailwind CSS"],
+    title: "Certifie",
+    desc: "Certifie.id is a professional legal services platform helping Indonesian businesses navigate company establishment, ISO certification, and SMK3 Kemnaker compliance — making the process faster, clearer, and more reliable.",
+    tags: ["Next.js", "Typescript", "Tailwind CSS"],
     moncode: true,
+    image: "/projects/certifie.png",
+    url: "https://certifie.id",
   },
   {
-    title: "Approval Flow (OA)",
-    desc: "Frontend approval workflow feature for an internal platform.",
-    tags: ["React", "TypeScript"],
+    title: "Ayovest",
+    desc: "Mutual fund investment platform. I led the Next.js and Vue.js frontend, refactored legacy code for better performance, and translated between vendors and business stakeholders.",
+    tags: ["Next.js", "TypeScript", "Vue.js"],
+    image: "/projects/ayovest.png",
+    url: "https://ayovest.id",
   },
-]; // TODO: add links/images
+  {
+    title: "PHL Architects",
+    desc: "Company profile site for PHL Architects — an award-winning architectural firm specializing in commercial, hospitality, office, and cultural buildings, with works exhibited internationally across Indonesia, Japan, Hong Kong, and the Netherlands..",
+    tags: ["Next.js", "TypeScript"],
+    image: "/projects/phl.png",
+    moncode: true,
+    url: "https://phlarchitect.com",
+  },
+];
 
 export const education = {
-  school: "Your University", // TODO
+  school: "Binus University International", // TODO
   degree: "Bachelor's Degree", // TODO
-  period: "20XX – 20XX", // TODO
-  points: ["Add highlights, GPA or achievements here."],
+  period: "2018 – 2022", // TODO
+  points: ["3.67 GPA"],
 };
 
 export const certifications = [
-  { name: "Certification One", issuer: "Issuer", date: "2024" }, // TODO
-  { name: "Certification Two", issuer: "Issuer", date: "2023" },
-  { name: "Certification Three", issuer: "Issuer", date: "2022" },
+  {
+    name: "MERN Stack Front To Back: Full Stack React, Redux & Node.js",
+    issuer: "Brad Traversy-Udemy",
+    date: "2021",
+  }, // TODO
+  {
+    name: "The Web Developer Bootcamp 2022",
+    issuer: "Colt Steele-Udemy",
+    date: "2022",
+  },
+  // { name: "Certification Three", issuer: "Issuer", date: "2022" },
 ];

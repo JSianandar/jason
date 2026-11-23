@@ -40,6 +40,15 @@ export default function Contact() {
           </span>
           <span>Designed & built with Next.js and Tailwind CSS</span>
         </div>
+        <a
+          href="https://www.flaticon.com/free-icons/code"
+          title="code icons"
+          target="_blank"
+          rel="noreferrer"
+          className="hover:text-accent"
+        >
+          Code icons created by Magnific - Flaticon
+        </a>
       </Reveal>
     </section>
   );
