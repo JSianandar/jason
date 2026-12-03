@@ -7,7 +7,7 @@ export const profile = {
   email: "sianandarjason@gmail.com", // TODO: replace with your real email
   linkedin: "https://www.linkedin.com/in/jason-sianandar-1a9a40202/", // TODO
   github: "https://github.com/JSianandar", // TODO
-  cv: "/JSenpai-CV.pdf", // put your CV in /public with this name
+  cv: "/Jason_Sianandar_Resume_Nov26.pdf", // put your CV in /public with this name
   intro: [
     "I'm a Full Stack Developer with 3+ years of experience turning ideas into fast, reliable web products, from finance and IoT platforms to websites for clients in all kinds of industries.",
     "I care about the outcome, not just the code: workflows that save people time, dashboards that make data clear, and sites that do their job well.",
